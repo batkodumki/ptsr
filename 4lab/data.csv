@@ -1,0 +1,11 @@
+id,name,Expert_A,Expert_B,Expert_C,Expert_D,Expert_E,L1 / адитивний (сума),L1 / мінімакс (макс),Хемінга / мінімакс (макс),Хемінга / адитивний (сума)
+1,Delta Air Lines,8,5,8,8,7,8,8,9,9
+2,American Airlines,9,8,6,6,3,6,9,8,8
+3,United Airlines,6,2,1,4,2,1,1,2,2
+4,Southwest Airlines,1,6,9,5,9,9,5,7,6
+5,Ryanair,4,7,7,9,1,7,2,4,7
+6,Lufthansa,7,3,2,3,8,3,4,6,4
+7,Emirates,2,4,5,7,6,4,7,3,5
+8,Qatar Airways,3,1,3,2,4,2,3,1,1
+9,Air France,5,9,4,1,5,5,6,5,3
+10,Plain,10,10,10,10,10,10,10,10,10
